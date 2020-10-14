@@ -5,3 +5,5 @@
 
 [Server Push Checklist](https://github.com/KangyKSLG/Technological/wiki/Server-Push-Checklist)
 
+[Release Versioning Nomenclature](https://github.com/Team-Technological/Technological/wiki/Release-Versioning-Nomenclature)
+
